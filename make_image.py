@@ -308,7 +308,6 @@ def draw_candle(c, x, y, w, h):
     # wick + candle body
     c.rect(cx - 1, y + 22, 2, 4, INK)
     c.rect(cx - 10, y + 26, 20, 28, PAPER)
-    c.rect(cx - 10, y + 26, 20, 28, INK) if False else None
     c.rect(cx - 10, y + 26, 2, 28, INK)
     c.rect(cx + 8, y + 26, 2, 28, INK)
     c.rect(cx - 10, y + 26, 20, 2, INK)
@@ -328,7 +327,6 @@ def draw_thermo(c, x, y, w, h):
     c.circle(cx, y + 50, 10, INK)
     # tube
     c.rect(cx - 5, y + 8, 10, 44, PAPER)
-    c.rect(cx - 5, y + 8, 10, 44, INK) if False else None
     c.rect(cx - 5, y + 8, 2, 44, INK)
     c.rect(cx + 3, y + 8, 2, 44, INK)
     c.rect(cx - 5, y + 8, 10, 2, INK)
